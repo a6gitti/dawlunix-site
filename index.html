@@ -223,31 +223,31 @@
     <!-- ========== DOWNLOAD ========== -->
     <!--
       The .deb is a GitHub Release asset, not a file in this repository.
-      The package version is 1.0.0~beta4. The hosted filename is
-      dawlunix_1.0.0-beta4_amd64.deb. This release's only asset is that file.
+      The package version is 1.0.0~beta9. The hosted filename is
+      dawlunix_1.0.0.beta9_amd64.deb. This release's only asset is that file.
       Install commands use that filename.
     -->
     
     <section id="download" class="band" aria-labelledby="download-title">
       <div class="wrap narrow">
         <p class="kicker">Download</p>
-        <h2 id="download-title">DawLunix 1.0.0 beta 4.1</h2>
+        <h2 id="download-title">DawLunix 1.0.0 beta 9</h2>
         <p class="beta-notice" role="note"><strong>Beta.</strong> Expect bugs. Keep backups of your projects.</p>
-        <p><strong>New in beta 4.</strong> In the playlist and piano roll, <kbd>Ctrl</kbd>+drag draws a selection box. <kbd>Ctrl</kbd>+click, <kbd>Shift</kbd>+drag to add, <kbd>Ctrl</kbd>+<kbd>A</kbd>, <kbd>Esc</kbd>, <kbd>Delete</kbd>, and <kbd>Ctrl</kbd>+<kbd>D</kbd> work with that selection. <kbd>Shift</kbd>+drag on a note duplicates it. The track header and its mixer strip highlight together. Undo and redo keep 40 steps: <kbd>Ctrl</kbd>+<kbd>Z</kbd>, and <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Z</kbd> or <kbd>Ctrl</kbd>+<kbd>Y</kbd>.</p>
+        <p><strong>New in beta 9.</strong> Two new mixer plugins: <strong>dShine</strong>, the exciter (lifts the highs and the transients, from subtle to maxed), and <strong>dBoom</strong>, the bass booster (pick the bass band, boost it up to +12 dB, warm it with saturation, blend with Mix). Hold <kbd>Alt</kbd> and drag a clip to place it anywhere without grid snapping. Mono recordings now export to both speakers, and masters export professionally: MP3 at 320 kbps CBR with ID3 tags, WAV with broadcast metadata.</p>
         <p class="download-actions">
-          <a class="button" href="https://github.com/a6gitti/dawlunix-site/releases/download/v1.0.0-beta4.1/dawlunix_1.0.0.beta4.1_amd64.deb">Download DawLunix 1.0.0 beta 4.1 (.deb)</a>
+          <a class="button" href="https://github.com/a6gitti/dawlunix-site/releases/download/v1.0.0-beta9/dawlunix_1.0.0.beta9_amd64.deb">Download DawLunix 1.0.0 beta 9 (.deb)</a>
         </p>
         <p class="aside">Wine is optional. You only need it if you want to use Windows VST3 plugins through yabridge.</p>
         <p>DawLunix runs fully without Wine: dSynth, drums, the mixer, export, and native Linux VST3s such as Surge XT.</p>
         <h3>Supported systems</h3>
         <p>Ubuntu 22.04 and 24.04, amd64. Built on Ubuntu 22.04.</p>
         <h3>Checksum</h3>
-        <p class="checksum">sha256 <code>1c4f8e9d3e6ac400ccf9cf2d7a4b59e3a1a05afcbe1e09044ae2129263df165f</code></p>
-        <p>The file is 18,088,666 bytes. The hosted name is <code>dawlunix_1.0.0-beta4_amd64.deb</code>. The package version is <code>1.0.0~beta4</code>. It is the only asset on the <a href="https://github.com/a6gitti/dawlunix-site/releases/tag/v1.0.0-beta4">v1.0.0-beta4</a> pre-release.</p>
+        <p class="checksum">sha256 <code>826044c2204837d86007a81cd9fbda8728166a8e26594780cf260cfd6eaa0c99</code></p>
+        <p>The file is 27,195,642 bytes. The hosted name is <code>dawlunix_1.0.0.beta9_amd64.deb</code>. The package version is <code>1.0.0~beta9</code>. It is the only asset on the <a href="https://github.com/a6gitti/dawlunix-site/releases/tag/v1.0.0-beta9">v1.0.0-beta9</a> pre-release.</p>
         <h3>Install</h3>
-        <pre class="command"><code>sudo apt install ./dawlunix_1.0.0-beta4_amd64.deb</code></pre>
+        <pre class="command"><code>sudo apt install ./dawlunix_1.0.0.beta9_amd64.deb</code></pre>
         <p>apt may pull in Wine as a Recommends. To skip it:</p>
-        <pre class="command"><code>sudo apt install --no-install-recommends ./dawlunix_1.0.0-beta4_amd64.deb</code></pre>
+        <pre class="command"><code>sudo apt install --no-install-recommends ./dawlunix_1.0.0.beta9_amd64.deb</code></pre>
         <p>Skipping recommended packages also skips <code>lame</code>. Install <code>lame</code> separately if you want MP3 export.</p>
         <h3>Uninstall</h3>
         <pre class="command"><code>sudo apt remove dawlunix</code></pre>
