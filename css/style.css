@@ -462,6 +462,15 @@ figcaption {
   font-size: 0.98rem;
 }
 
+/* Note under the showcase clip + the sound toggle. The frame's
+   line-height: 0 must not leak into them. */
+.showcase-note {
+  margin: 12px 0 0;
+  line-height: 1.5;
+  color: var(--muted);
+  font-size: 0.98rem;
+}
+
 .showcase {
   width: min(960px, 100%);
   margin: 8px auto 0;
