@@ -101,24 +101,25 @@
     </section>
 
     <!-- ========== FEATURES ========== -->
-    <section id="features" class="band" aria-labelledby="features-title">
+    <section id="features" class="band" aria-label="Features">
       <div class="wrap">
         <p class="kicker">Features</p>
-        <h2 id="features-title">What is in the window</h2>
         <div class="cards">
 
           <!-- Playlist and piano roll -->
           <article class="card">
             <h3>Playlist and piano roll</h3>
             <p>The playlist is the arrangement. Tracks can be renamed, another lane can be added, and the lane list scrolls when it grows. The timeline scrolls sideways out to bar 300.</p>
-            <p>MIDI clips and imported WAV or MP3 audio sit on the same lanes. Open the piano roll and the notes belong to that clip: move a note and the playlist stays in step with it. <kbd>Ctrl</kbd>+drag draws a selection box in the playlist or the piano roll. <kbd>Shift</kbd>+drag on a note duplicates it. <kbd>C</kbd> cuts the selected clip at the playhead. <kbd>S</kbd> toggles stretch on the selected clip.</p>
+            <p>MIDI clips and imported WAV or MP3 audio sit on the same lanes. Open the piano roll and the notes belong to that clip: move a note and the playlist stays in step with it. <kbd>Ctrl</kbd>+drag draws a selection box in the playlist or the piano roll. <kbd>Shift</kbd>+drag on a note duplicates it. <kbd>C</kbd> cuts the selected clip at the playhead. <kbd>S</kbd> toggles stretch on the selected clip. Hold <kbd>Alt</kbd> and drag to place a clip anywhere — no grid snapping.</p>
+            <p>Double-click an audio clip for a live editor: pitch (±24 semitones), reverse, pan, low/high cut filter, gain, and draggable fade in/out handles.</p>
           </article>
 
-          <!-- dSynth -->
+          <!-- dSynth and dLuxus -->
           <article class="card">
-            <h3>dSynth and its sampler</h3>
+            <h3>dSynth and dLuxus</h3>
             <p>dSynth is the built-in sampler, one on each playlist track. It opens from the <strong>dS</strong> button. A factory bank of eight sounds is already there: 808morphC, alienmorphC, bassmorphC, coolshiC, morphC, pluckC, poizC, and stringC.</p>
             <p>The Sampler row imports your own WAV, AIFF, FLAC, or MP3. Each source can be included, locked, muted, or soloed. Attack, decay, sustain, release, pitch, low cut, and high cut shape the tone. Generate blends the included sources, and Undo steps back.</p>
+            <p><strong>dLuxus</strong> is the second built-in instrument: a six-oscillator synth with a filter and full FX chain, an arpeggiator, a scope with meters, a randomizer, and 20 factory presets.</p>
           </article>
 
           <!-- Drum kit -->
@@ -131,21 +132,21 @@
           <!-- Mixer -->
           <article class="card">
             <h3>Mixer</h3>
-            <p>Ten channel strips plus a master. Every strip has a fader, pan, mute, solo, and a meter, and six plugin slots. Each fader shows a dB readout: drag the bubble, double-click to reset to 0 dB, <kbd>Ctrl</kbd>+drag for a finer move, or type a value. The stock plugins are EQ, Compressor, Reverb, Echo/Delay, Maximizer, and Halftime. Halftime is a tempo-synced tape-style slowdown, from 25% to 100% slower. 100% is half speed.</p>
-            <p><kbd>F9</kbd> shows or hides the mixer. It docks in the window, under the piano roll. The highlighted track header and its mixer strip stay in step.</p>
+            <p>Ten channel strips plus a master. Every strip has a fader, pan, mute, solo, and a meter, and six plugin slots. Each fader shows a dB readout: drag the bubble, double-click to reset to 0 dB, <kbd>Ctrl</kbd>+drag for a finer move, or type a value. <kbd>F9</kbd> shows or hides the mixer. It docks in the window, under the piano roll. The highlighted track header and its mixer strip stay in step.</p>
+            <p>The stock plugins: EQ, Compressor, Reverb, Echo/Delay, Maximizer, Halftime (a tempo-synced tape-style slowdown), Tune (live pitch correction), DEQ-5 (five-band dynamic EQ), dTravela (a time-travel pad), dDuck (sidechain ducking), <strong>dShine</strong> (the exciter: lifts the highs and the transients, from subtle to maxed) and <strong>dBoom</strong> (the bass booster: pick the band, boost it, warm it with saturation).</p>
           </article>
 
           <!-- VST3 -->
           <article class="card">
             <h3>VST3 instruments</h3>
-            <p>A playlist track can play dSynth or a Linux VST3 instrument. The picker scans <code>~/.vst3</code>, <code>/usr/lib/vst3</code>, and <code>/usr/local/lib/vst3</code>.</p>
+            <p>A playlist track can play dSynth, dLuxus, or a Linux VST3 instrument. The picker scans <code>~/.vst3</code>, <code>/usr/lib/vst3</code>, and <code>/usr/local/lib/vst3</code>.</p>
             <p>The project file stores the plugin file and its state, so the instrument comes back with the song. Surge XT is one instrument that format is written to remember. Windows VST3 plugins use <a href="#yabridge">yabridge</a>.</p>
           </article>
 
           <!-- Export -->
           <article class="card">
             <h3>WAV, MP3, and stems</h3>
-            <p>Export bounces the song from a small window. Master WAV is 24-bit. Master MP3 is there when the <code>lame</code> encoder is installed. All stems writes a 24-bit WAV for each playlist track that has a clip.</p>
+            <p>Export bounces the song from a small window. Master WAV is 24-bit broadcast WAV with metadata. Master MP3 is a professional 320 kbps CBR with ID3 tags, there when the <code>lame</code> encoder is installed. All stems writes a 24-bit WAV for each playlist track that has a clip. Exports can be cancelled while they run.</p>
             <p>Files are named from the project and saved in <code>Documents/DawLunix</code>, inside a folder called after the project.</p>
           </article>
 
@@ -183,46 +184,41 @@
               <li><kbd>Ctrl</kbd><span class="plus">+</span><kbd>Z</kbd> <span>Undo. The history is 40 steps.</span></li>
               <li><kbd>Ctrl</kbd><span class="plus">+</span><kbd>Shift</kbd><span class="plus">+</span><kbd>Z</kbd> <span>Redo. <kbd>Ctrl</kbd>+<kbd>Y</kbd> does the same.</span></li>
               <li><kbd>Ctrl</kbd><span class="plus">+</span><kbd>A</kbd> <span>Select all in the playlist or piano roll.</span></li>
+              <li><kbd>Ctrl</kbd><span class="plus">+</span><kbd>D</kbd> <span>Duplicate the selection just after itself: notes in the piano roll, clips in the playlist.</span></li>
               <li><kbd>Home</kbd> <span>Scroll the timeline back to the start</span></li>
               <li><kbd>Delete</kbd> <span>Delete the selection: piano-roll notes, or the selected clip when the piano roll is hidden. Backspace does the same.</span></li>
               <li><kbd>F9</kbd> <span>Show or hide the mixer</span></li>
               <li><kbd>Escape</kbd> <span>Clear a selection. Also closes a track rename or a plugin popup, then asks whether to quit.</span></li>
             </ul>
+            <p>With the mouse: hold <kbd>Alt</kbd> and drag a clip to place it anywhere without grid snapping (release without <kbd>Alt</kbd> and it lands back on the 16th-note grid). Double-click an audio clip to open its editor.</p>
           </article>
         </div>
       </div>
     </section>
 
     <!-- ========== SCREENSHOTS ========== -->
-    <section id="screenshots" class="band" aria-labelledby="screenshots-title">
+    <section id="screenshots" class="band" aria-label="Screenshots">
       <div class="wrap">
         <p class="kicker">Screenshots</p>
-        <h2 id="screenshots-title">The window, as it runs</h2>
-        <p class="section-lead">Captured from DawLunix itself. On a phone, swipe a wide picture sideways inside its frame.</p>
+        <p class="section-lead">Captured from DawLunix 1.0.0 beta 9 while it plays the demo arrangement. On a phone, swipe a wide picture sideways inside its frame.</p>
         <div class="shots">
           <figure>
             <div class="frame" tabindex="0">
-              <img src="images/screenshot-playlist.png" width="1460" height="770" alt="DawLunix arrangement window: drum grid with kick, snare, hi-hat and open hat, a piano roll, and playlist tracks named Keys, Lead, Bass and Perc, each with a MIDI clip.">
+              <img src="images/screenshot-arrangement.png" width="1450" height="800" alt="DawLunix arrangement window: the drum grid playing a beat, ten mixer strips with dShine, dBoom and a maximizer loaded, and playlist tracks Bass, Keys, Lead and Perc with audio and MIDI clips running under the playhead.">
             </div>
-            <figcaption>Playlist. Drums across the top, the piano roll under them, and four tracks with MIDI clips.</figcaption>
+            <figcaption>The whole window playing the demo beat: drum grid, mixer strips with dShine and dBoom in their slots, and the playlist running under the playhead.</figcaption>
           </figure>
           <figure>
             <div class="frame" tabindex="0">
-              <img src="images/screenshot-piano-roll.png" width="900" height="188" alt="Piano roll on the Keys track in DawLunix, with green MIDI notes and a yellow playhead.">
+              <img src="images/screenshot-plugins.png" width="1450" height="800" alt="DawLunix with the dBoom bass booster popup open over the Keys strip: Freq, Boost, Sat, Rumble and Mix knobs and a green boosted-lows meter, with the playlist playing behind it.">
             </div>
-            <figcaption>Piano roll on the Keys track. The notes are the same ones sitting in the playlist clip.</figcaption>
+            <figcaption>dBoom open on the Keys strip. The knobs sit over a live meter of the boosted lows; dShine opens the same way on the Bass strip.</figcaption>
           </figure>
           <figure>
             <div class="frame" tabindex="0">
-              <img src="images/screenshot-mixer.png" width="1640" height="200" alt="DawLunix mixer with strips for Keys, Lead, Bass, Perc, six more channels, and Master. Plugin slots show EQ, Compressor, Reverb, Delay, and Maximizer.">
+              <img src="images/screenshot-piano-roll.png" width="1450" height="800" alt="DawLunix with the piano roll open on the Lead track: green MIDI notes across the roll, a piano keyboard on the left, and the mixer strips below.">
             </div>
-            <figcaption>Mixer open. Ten channels plus master. This pass has EQ, a compressor, reverb, echo/delay, and a maximizer loaded.</figcaption>
-          </figure>
-          <figure>
-            <div class="frame" tabindex="0">
-              <img src="images/screenshot-dsynth.png" width="820" height="740" alt="dSynth window with Attack, Decay, Sustain, Release, Pitch, Low cut and High cut knobs, eight factory sounds, and a Sampler row ready for an imported sample.">
-            </div>
-            <figcaption>dSynth. Factory sounds, the tone knobs, and the Sampler row underneath.</figcaption>
+            <figcaption>Piano roll on the Lead track. The notes belong to the Lead clips; the highlighted strip follows the selected track.</figcaption>
           </figure>
         </div>
       </div>
@@ -250,8 +246,8 @@
         <h3>Supported systems</h3>
         <p>Ubuntu 22.04 and 24.04, amd64. Built on Ubuntu 22.04.</p>
         <h3>Checksum</h3>
-        <p class="checksum">sha256 <code>826044c2204837d86007a81cd9fbda8728166a8e26594780cf260cfd6eaa0c99</code></p>
-        <p>The file is 27,195,642 bytes. The hosted name is <code>dawlunix_1.0.0.beta9_amd64.deb</code>. The package version is <code>1.0.0~beta9</code>. It is the only asset on the <a href="https://github.com/a6gitti/dawlunix-site/releases/tag/v1.0.0-beta9">v1.0.0-beta9</a> pre-release.</p>
+        <p class="checksum">sha256 <code>b3b7866f3cd267d503de23a323f37908dcf0a7d4bb890c97ae0620beebc467bf</code></p>
+        <p>The file is 27,206,018 bytes. The hosted name is <code>dawlunix_1.0.0.beta9_amd64.deb</code>. The package version is <code>1.0.0~beta9</code>. It is the only asset on the <a href="https://github.com/a6gitti/dawlunix-site/releases/tag/v1.0.0-beta9">v1.0.0-beta9</a> pre-release.</p>
         <h3>Install</h3>
         <pre class="command"><code>sudo apt install ./dawlunix_1.0.0.beta9_amd64.deb</code></pre>
         <p>apt may pull in Wine as a Recommends. To skip it:</p>
@@ -270,6 +266,8 @@
       <p>Made by a beat maker, for beat makers.</p>
       <p><a href="https://github.com/a6gitti">github.com/a6gitti</a></p>
       <p><strong>Credits</strong></p>
+      <p>Built with <a href="https://juce.com/">JUCE 9</a>, the cross-platform C++ audio framework, dual-licensed under AGPLv3 and a commercial license. Its licence text is included in the package at <code>/usr/share/doc/dawlunix/juce-LICENSE</code>.</p>
+      <p>MP3 export uses <a href="https://lame.sourceforge.io/">LAME</a> (LGPL), installed as a recommended package.</p>
       <p>yabridge 5.1.1 by Robbert van der Helm, GPL-3.0. <a href="https://github.com/robbert-vdh/yabridge">github.com/robbert-vdh/yabridge</a>. Its license is included in the package at <code>/usr/share/doc/dawlunix/yabridge-LICENSE</code>.</p>
     </div>
   </footer>
