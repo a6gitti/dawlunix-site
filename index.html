@@ -111,7 +111,7 @@
             <h3>Playlist and piano roll</h3>
             <p>The playlist is the arrangement. Tracks can be renamed, another lane can be added, and the lane list scrolls when it grows. The timeline scrolls sideways out to bar 300.</p>
             <p>MIDI clips and imported WAV or MP3 audio sit on the same lanes. Open the piano roll and the notes belong to that clip: move a note and the playlist stays in step with it. <kbd>Ctrl</kbd>+drag draws a selection box in the playlist or the piano roll. <kbd>Shift</kbd>+drag on a note duplicates it. <kbd>C</kbd> cuts the selected clip at the playhead. <kbd>S</kbd> toggles stretch on the selected clip. Hold <kbd>Alt</kbd> and drag to place a clip anywhere — no grid snapping.</p>
-            <p>Drag a MIDI clip's right edge (from the middle down) to change its length — snapped to the grid, or hold <kbd>Alt</kbd> to size it freely. Shortening never deletes notes: anything past the end stays quiet until the edge comes back.</p>
+            <p>Drag a MIDI clip's right edge (from the middle down) to change its length — snapped to the grid, or hold <kbd>Alt</kbd> to size it freely. Shortening never deletes notes: anything past the end stays quiet until the edge comes back. Drag the boundary below a track row to make that track taller or shorter (40–210 px) — heights undo and save with the project.</p>
             <p>Double-click an audio clip for a live editor: pitch (±24 semitones), reverse, pan, low/high cut filter, gain, and draggable fade in/out handles.</p>
           </article>
 
@@ -229,31 +229,31 @@
     <!-- ========== DOWNLOAD ========== -->
     <!--
       The .deb is a GitHub Release asset, not a file in this repository.
-      The package version is 1.0.0~beta12. The hosted filename is
-      dawlunix_1.0.0.beta12_amd64.deb. This release's only asset is that file.
+      The package version is 1.0.0~beta13. The hosted filename is
+      dawlunix_1.0.0.beta13_amd64.deb. This release's only asset is that file.
       Install commands use that filename.
     -->
 
     <section id="download" class="band" aria-labelledby="download-title">
       <div class="wrap narrow">
         <p class="kicker">Download</p>
-        <h2 id="download-title">DawLunix 1.0.0 beta 12</h2>
+        <h2 id="download-title">DawLunix 1.0.0 beta 13</h2>
         <p class="beta-notice" role="note"><strong>Beta.</strong> Expect bugs. Keep backups of your projects.</p>
-        <p><strong>New in beta 12.</strong> The clip editor's <strong>volume fader</strong> is front and centre: double-click an audio clip and the Volume row raises or lowers <strong>that clip alone</strong> from −24 to +24 dB — bring dynamics into the mix clip by clip. A notch marks 0 dB, the readout shows the exact dB, and the trim shows as a tag right on the clip. Everything from beta 11 stays: resize MIDI clips by dragging their right edge (Alt for free length), click-to-preview sounds in the sidebar, the dShine exciter and dBoom bass booster, and professional 320 kbps CBR MP3 / broadcast WAV masters.</p>
+        <p><strong>New in beta 13.</strong> <strong>Resize tracks vertically.</strong> Grab the boundary below any track row and drag: that track grows or shrinks (40–210 px) so the row you are editing stands out and the quiet ones get out of the way. Heights undo (<kbd>Ctrl</kbd>+<kbd>Z</kbd>) and save with the project. Everything from earlier betas stays: resize MIDI clips by dragging their right edge (Alt for free length), click-to-preview sounds in the sidebar, the clip editor's per-clip Volume fader, the dShine exciter and dBoom bass booster, and professional 320 kbps CBR MP3 / broadcast WAV masters.</p>
         <p class="download-actions">
-          <a class="button" href="https://github.com/a6gitti/dawlunix-site/releases/download/v1.0.0-beta12/dawlunix_1.0.0.beta12_amd64.deb">Download DawLunix 1.0.0 beta 12 (.deb)</a>
+          <a class="button" href="https://github.com/a6gitti/dawlunix-site/releases/download/v1.0.0-beta13/dawlunix_1.0.0.beta13_amd64.deb">Download DawLunix 1.0.0 beta 13 (.deb)</a>
         </p>
         <p class="aside">Wine is optional. You only need it if you want to use Windows VST3 plugins through yabridge.</p>
         <p>DawLunix runs fully without Wine: dSynth, drums, the mixer, export, and native Linux VST3s such as Surge XT.</p>
         <h3>Supported systems</h3>
         <p>Ubuntu 22.04 and 24.04, amd64. Built on Ubuntu 22.04.</p>
         <h3>Checksum</h3>
-        <p class="checksum">sha256 <code>452d32f25c9c84f42465ff015b709161194f81be50fa9701144a9b44e8271f2e</code></p>
-        <p>The file is 27,209,556 bytes. The hosted name is <code>dawlunix_1.0.0.beta12_amd64.deb</code>. The package version is <code>1.0.0~beta12</code>. It is the only asset on the <a href="https://github.com/a6gitti/dawlunix-site/releases/tag/v1.0.0-beta12">v1.0.0-beta12</a> pre-release.</p>
+        <p class="checksum">sha256 <code>9809dc28137191068af000d4eeb37975ab32dbf1931a5f433946efdebd7448fa</code></p>
+        <p>The file is 27,224,790 bytes. The hosted name is <code>dawlunix_1.0.0.beta13_amd64.deb</code>. The package version is <code>1.0.0~beta13</code>. It is the only asset on the <a href="https://github.com/a6gitti/dawlunix-site/releases/tag/v1.0.0-beta13">v1.0.0-beta13</a> pre-release.</p>
         <h3>Install</h3>
-        <pre class="command"><code>sudo apt install ./dawlunix_1.0.0.beta12_amd64.deb</code></pre>
+        <pre class="command"><code>sudo apt install ./dawlunix_1.0.0.beta13_amd64.deb</code></pre>
         <p>apt may pull in Wine as a Recommends. To skip it:</p>
-        <pre class="command"><code>sudo apt install --no-install-recommends ./dawlunix_1.0.0.beta12_amd64.deb</code></pre>
+        <pre class="command"><code>sudo apt install --no-install-recommends ./dawlunix_1.0.0.beta13_amd64.deb</code></pre>
         <p>Skipping recommended packages also skips <code>lame</code>. Install <code>lame</code> separately if you want MP3 export.</p>
         <h3>Uninstall</h3>
         <pre class="command"><code>sudo apt remove dawlunix</code></pre>
