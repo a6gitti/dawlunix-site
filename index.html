@@ -229,36 +229,31 @@
     <!-- ========== DOWNLOAD ========== -->
     <!--
       The .deb is a GitHub Release asset, not a file in this repository.
-      The package version is 1.0.0~beta15. The hosted filename is
-      dawlunix_1.0.0.beta15_amd64.deb. This release's only asset is that file.
+      The package version is 1.0.0~beta16. The hosted filename is
+      dawlunix_1.0.0.beta16_amd64.deb. This release's only asset is that file.
       Install commands use that filename.
     -->
 
     <section id="download" class="band" aria-labelledby="download-title">
       <div class="wrap narrow">
         <p class="kicker">Download</p>
-        <h2 id="download-title">DawLunix 1.0.0 beta 15</h2>
+        <h2 id="download-title">DawLunix 1.0.0 beta 16</h2>
         <p class="beta-notice" role="note"><strong>Beta.</strong> Expect bugs. Keep backups of your projects.</p>
-        <p><strong>New in beta 15.</strong> <strong>dFont — the Lunix soundfont player.</strong> A new built-in instrument that plays SoundFont banks with the packages baked into the app, so you never download a thing: <strong>MuseScore General</strong> (MIT, ~40&nbsp;MB — grand piano, strings, brass, woodwinds, guitars, choirs, drums) and <strong>GeneralUser GS</strong> (free licence, ~31&nbsp;MB — punchy leads, retro and synth sounds, 261 instruments). Pick the <strong>dF</strong> instrument, choose font + preset, and play from the piano roll or a MIDI clip — 16 voices per track, live keyboard, and it saves in the project file. Hand-written synth (SF2 + SF3), no new runtime dependencies. Everything from earlier betas stays: <strong>dMod, the Lunix modular</strong> (press <kbd>F10</kbd> — nodes, cables, FM, granular, factory patches), <strong>the transparent master limiter</strong> (the mix no longer ducks into the loudest sound), resize tracks vertically, resize MIDI clips by dragging their right edge (Alt for free length), click-to-preview sounds in the sidebar, the clip editor's per-clip Volume fader, the dShine exciter and dBoom bass booster, the dLuxus synth, and professional 320 kbps CBR MP3 / broadcast WAV masters.</p>
+        <p><strong>New in beta 16.</strong> <strong>dFont Studio — the soundfont editor.</strong> Open it from any dFont window and build your own instruments: browse a bank's presets, zones and samples, add or remove any of them, edit every generator in plain units (envelopes in seconds and dB, filter in Hz, pan in percent, tuning in semitones and cents), set key and velocity ranges per zone, adjust loop points and root keys, and <strong>import WAV/AIFF/FLAC samples</strong> straight into your font. Save standard .sf2 files that Polyphone and every other player open, and hit <strong>Apply to track</strong> to audition your edits instantly. A hand-written SoundFont writer backs it — verified by automated tests that edit a bank, save it, load it back and render in-tune audio. Everything from earlier betas stays: <strong>dFont</strong> with MuseScore General + GeneralUser GS baked in, <strong>dMod, the Lunix modular</strong> (F10), <strong>the transparent master limiter</strong>, resize tracks vertically, resize MIDI clips (Alt = free length), click-to-preview sounds, the clip editor's Volume fader, dShine and dBoom, the dLuxus synth, and professional 320 kbps CBR MP3 / broadcast WAV masters.</p>
         <p class="download-actions">
-          <a class="button" href="https://github.com/a6gitti/dawlunix-site/releases/download/v1.0.0-beta15/dawlunix_1.0.0.beta15_amd64.deb">Download DawLunix 1.0.0 beta 15 (.deb)</a>
+          <a class="button" href="https://github.com/a6gitti/dawlunix-site/releases/download/v1.0.0-beta16/dawlunix_1.0.0.beta16_amd64.deb">Download DawLunix 1.0.0 beta 16 (.deb)</a>
         </p>
         <p class="aside">Wine is optional. You only need it if you want to use Windows VST3 plugins through yabridge.</p>
         <p>DawLunix runs fully without Wine: dSynth, drums, the mixer, export, and native Linux VST3s such as Surge XT.</p>
         <h3>Supported systems</h3>
         <p>Ubuntu 22.04 and 24.04, amd64. Built on Ubuntu 22.04.</p>
         <h3>Checksum</h3>
-        <p class="checksum">sha256 <code>652bc7c9c67ef9066649f677aa9e62700a5ef362513ae82c8430ddcef37f1418</code></p>
-        <p>The file is 92,216,946 bytes. The hosted name is <code>dawlunix_1.0.0.beta15_amd64.deb</code>. The package version is <code>1.0.0~beta15</code>. It is the only asset on the <a href="https://github.com/a6gitti/dawlunix-site/releases/tag/v1.0.0-beta15">v1.0.0-beta15</a> pre-release.</p>
+        <p class="checksum">sha256 <code>27d4ce265a5b6eb9e18d039c1c356dae7a5e515bcfb81618cc9cb40858139dda</code></p>
+        <p>The file is 92,280,522 bytes. The hosted name is <code>dawlunix_1.0.0.beta16_amd64.deb</code>. The package version is <code>1.0.0~beta16</code>. It is the only asset on the <a href="https://github.com/a6gitti/dawlunix-site/releases/tag/v1.0.0-beta16">v1.0.0-beta16</a> pre-release.</p>
         <h3>Install</h3>
-        <pre class="command"><code>sudo apt install ./dawlunix_1.0.0.beta15_amd64.deb</code></pre>
+        <pre class="command"><code>sudo apt install ./dawlunix_1.0.0.beta16_amd64.deb</code></pre>
         <p>apt may pull in Wine as a Recommends. To skip it:</p>
-        <pre class="command"><code>sudo apt install --no-install-recommends ./dawlunix_1.0.0.beta15_amd64.deb</code></pre>
-        <p>Skipping recommended packages also skips <code>lame</code>. Install <code>lame</code> separately if you want MP3 export.</p>
-        <h3>Uninstall</h3>
-        <pre class="command"><code>sudo apt remove dawlunix</code></pre>
-      </div>
-    </section>
+        <pre class="command"><code>sudo apt install --no-install-recommends ./dawlunix_1.0.0.beta16_amd64.deb</code></pre></section>
   </main>
 
   <!-- ========== FOOTER ========== -->
