@@ -229,31 +229,31 @@
     <!-- ========== DOWNLOAD ========== -->
     <!--
       The .deb is a GitHub Release asset, not a file in this repository.
-      The package version is 1.0.0~beta13. The hosted filename is
-      dawlunix_1.0.0.beta13_amd64.deb. This release's only asset is that file.
+      The package version is 1.0.0~beta14. The hosted filename is
+      dawlunix_1.0.0.beta14_amd64.deb. This release's only asset is that file.
       Install commands use that filename.
     -->
 
     <section id="download" class="band" aria-labelledby="download-title">
       <div class="wrap narrow">
         <p class="kicker">Download</p>
-        <h2 id="download-title">DawLunix 1.0.0 beta 13</h2>
+        <h2 id="download-title">DawLunix 1.0.0 beta 14</h2>
         <p class="beta-notice" role="note"><strong>Beta.</strong> Expect bugs. Keep backups of your projects.</p>
-        <p><strong>New in beta 13.</strong> <strong>Resize tracks vertically.</strong> Grab the boundary below any track row and drag: that track grows or shrinks (40–210 px) so the row you are editing stands out and the quiet ones get out of the way. Heights undo (<kbd>Ctrl</kbd>+<kbd>Z</kbd>) and save with the project. Everything from earlier betas stays: resize MIDI clips by dragging their right edge (Alt for free length), click-to-preview sounds in the sidebar, the clip editor's per-clip Volume fader, the dShine exciter and dBoom bass booster, and professional 320 kbps CBR MP3 / broadcast WAV masters.</p>
+        <p><strong>New in beta 14.</strong> <strong>dMod — the Lunix modular.</strong> A new built-in instrument where you build the sound itself: right-click the canvas to add nodes, drag cables between inlets and outlets like an Unreal blueprint. Stack oscillators, wire up FM, patch a filter's cutoff from an envelope or LFO, and route through delay, flanger, reverb, distortion, bitcrusher, compressor, half-time and pitch nodes — then play it from the piano roll. Sample and granular nodes load any audio file, and six factory patches (Init, Cool Lead, Sub Bass, FM Keys, Pluck, Dark Ambience) get you started. Press <kbd>F10</kbd> to open the canvas over the playlist; the piano roll stays visible above it. Also new: <strong>the mixer no longer ducks your mix into the loudest sound</strong> — the master maximizer is now a transparent look-ahead limiter, so a quiet pad keeps its exact level before, during and after a heavy 808, and every track stays heard as an equal. Everything from earlier betas stays: resize tracks vertically, resize MIDI clips by dragging their right edge (Alt for free length), click-to-preview sounds in the sidebar, the clip editor's per-clip Volume fader, the dShine exciter and dBoom bass booster, the dLuxus synth, and professional 320 kbps CBR MP3 / broadcast WAV masters.</p>
         <p class="download-actions">
-          <a class="button" href="https://github.com/a6gitti/dawlunix-site/releases/download/v1.0.0-beta13/dawlunix_1.0.0.beta13_amd64.deb">Download DawLunix 1.0.0 beta 13 (.deb)</a>
+          <a class="button" href="https://github.com/a6gitti/dawlunix-site/releases/download/v1.0.0-beta14/dawlunix_1.0.0.beta14_amd64.deb">Download DawLunix 1.0.0 beta 14 (.deb)</a>
         </p>
         <p class="aside">Wine is optional. You only need it if you want to use Windows VST3 plugins through yabridge.</p>
         <p>DawLunix runs fully without Wine: dSynth, drums, the mixer, export, and native Linux VST3s such as Surge XT.</p>
         <h3>Supported systems</h3>
         <p>Ubuntu 22.04 and 24.04, amd64. Built on Ubuntu 22.04.</p>
         <h3>Checksum</h3>
-        <p class="checksum">sha256 <code>9809dc28137191068af000d4eeb37975ab32dbf1931a5f433946efdebd7448fa</code></p>
-        <p>The file is 27,224,790 bytes. The hosted name is <code>dawlunix_1.0.0.beta13_amd64.deb</code>. The package version is <code>1.0.0~beta13</code>. It is the only asset on the <a href="https://github.com/a6gitti/dawlunix-site/releases/tag/v1.0.0-beta13">v1.0.0-beta13</a> pre-release.</p>
+        <p class="checksum">sha256 <code>2d5facb3c44a441a66fcc1941fccd60792fc010c62f67bc5bcd713401cd6a0a1</code></p>
+        <p>The file is 27,318,902 bytes. The hosted name is <code>dawlunix_1.0.0.beta14_amd64.deb</code>. The package version is <code>1.0.0~beta14</code>. It is the only asset on the <a href="https://github.com/a6gitti/dawlunix-site/releases/tag/v1.0.0-beta14">v1.0.0-beta14</a> pre-release.</p>
         <h3>Install</h3>
-        <pre class="command"><code>sudo apt install ./dawlunix_1.0.0.beta13_amd64.deb</code></pre>
+        <pre class="command"><code>sudo apt install ./dawlunix_1.0.0.beta14_amd64.deb</code></pre>
         <p>apt may pull in Wine as a Recommends. To skip it:</p>
-        <pre class="command"><code>sudo apt install --no-install-recommends ./dawlunix_1.0.0.beta13_amd64.deb</code></pre>
+        <pre class="command"><code>sudo apt install --no-install-recommends ./dawlunix_1.0.0.beta14_amd64.deb</code></pre>
         <p>Skipping recommended packages also skips <code>lame</code>. Install <code>lame</code> separately if you want MP3 export.</p>
         <h3>Uninstall</h3>
         <pre class="command"><code>sudo apt remove dawlunix</code></pre>
