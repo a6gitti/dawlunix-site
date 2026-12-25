@@ -229,31 +229,31 @@
     <!-- ========== DOWNLOAD ========== -->
     <!--
       The .deb is a GitHub Release asset, not a file in this repository.
-      The package version is 1.0.0~beta14. The hosted filename is
-      dawlunix_1.0.0.beta14_amd64.deb. This release's only asset is that file.
+      The package version is 1.0.0~beta15. The hosted filename is
+      dawlunix_1.0.0.beta15_amd64.deb. This release's only asset is that file.
       Install commands use that filename.
     -->
 
     <section id="download" class="band" aria-labelledby="download-title">
       <div class="wrap narrow">
         <p class="kicker">Download</p>
-        <h2 id="download-title">DawLunix 1.0.0 beta 14</h2>
+        <h2 id="download-title">DawLunix 1.0.0 beta 15</h2>
         <p class="beta-notice" role="note"><strong>Beta.</strong> Expect bugs. Keep backups of your projects.</p>
-        <p><strong>New in beta 14.</strong> <strong>dMod — the Lunix modular.</strong> A new built-in instrument where you build the sound itself: right-click the canvas to add nodes, drag cables between inlets and outlets like an Unreal blueprint. Stack oscillators, wire up FM, patch a filter's cutoff from an envelope or LFO, and route through delay, flanger, reverb, distortion, bitcrusher, compressor, half-time and pitch nodes — then play it from the piano roll. Sample and granular nodes load any audio file, and six factory patches (Init, Cool Lead, Sub Bass, FM Keys, Pluck, Dark Ambience) get you started. Press <kbd>F10</kbd> to open the canvas over the playlist; the piano roll stays visible above it. Also new: <strong>the mixer no longer ducks your mix into the loudest sound</strong> — the master maximizer is now a transparent look-ahead limiter, so a quiet pad keeps its exact level before, during and after a heavy 808, and every track stays heard as an equal. Everything from earlier betas stays: resize tracks vertically, resize MIDI clips by dragging their right edge (Alt for free length), click-to-preview sounds in the sidebar, the clip editor's per-clip Volume fader, the dShine exciter and dBoom bass booster, the dLuxus synth, and professional 320 kbps CBR MP3 / broadcast WAV masters.</p>
+        <p><strong>New in beta 15.</strong> <strong>dFont — the Lunix soundfont player.</strong> A new built-in instrument that plays SoundFont banks with the packages baked into the app, so you never download a thing: <strong>MuseScore General</strong> (MIT, ~40&nbsp;MB — grand piano, strings, brass, woodwinds, guitars, choirs, drums) and <strong>GeneralUser GS</strong> (free licence, ~31&nbsp;MB — punchy leads, retro and synth sounds, 261 instruments). Pick the <strong>dF</strong> instrument, choose font + preset, and play from the piano roll or a MIDI clip — 16 voices per track, live keyboard, and it saves in the project file. Hand-written synth (SF2 + SF3), no new runtime dependencies. Everything from earlier betas stays: <strong>dMod, the Lunix modular</strong> (press <kbd>F10</kbd> — nodes, cables, FM, granular, factory patches), <strong>the transparent master limiter</strong> (the mix no longer ducks into the loudest sound), resize tracks vertically, resize MIDI clips by dragging their right edge (Alt for free length), click-to-preview sounds in the sidebar, the clip editor's per-clip Volume fader, the dShine exciter and dBoom bass booster, the dLuxus synth, and professional 320 kbps CBR MP3 / broadcast WAV masters.</p>
         <p class="download-actions">
-          <a class="button" href="https://github.com/a6gitti/dawlunix-site/releases/download/v1.0.0-beta14/dawlunix_1.0.0.beta14_amd64.deb">Download DawLunix 1.0.0 beta 14 (.deb)</a>
+          <a class="button" href="https://github.com/a6gitti/dawlunix-site/releases/download/v1.0.0-beta15/dawlunix_1.0.0.beta15_amd64.deb">Download DawLunix 1.0.0 beta 15 (.deb)</a>
         </p>
         <p class="aside">Wine is optional. You only need it if you want to use Windows VST3 plugins through yabridge.</p>
         <p>DawLunix runs fully without Wine: dSynth, drums, the mixer, export, and native Linux VST3s such as Surge XT.</p>
         <h3>Supported systems</h3>
         <p>Ubuntu 22.04 and 24.04, amd64. Built on Ubuntu 22.04.</p>
         <h3>Checksum</h3>
-        <p class="checksum">sha256 <code>2d5facb3c44a441a66fcc1941fccd60792fc010c62f67bc5bcd713401cd6a0a1</code></p>
-        <p>The file is 27,318,902 bytes. The hosted name is <code>dawlunix_1.0.0.beta14_amd64.deb</code>. The package version is <code>1.0.0~beta14</code>. It is the only asset on the <a href="https://github.com/a6gitti/dawlunix-site/releases/tag/v1.0.0-beta14">v1.0.0-beta14</a> pre-release.</p>
+        <p class="checksum">sha256 <code>652bc7c9c67ef9066649f677aa9e62700a5ef362513ae82c8430ddcef37f1418</code></p>
+        <p>The file is 92,216,946 bytes. The hosted name is <code>dawlunix_1.0.0.beta15_amd64.deb</code>. The package version is <code>1.0.0~beta15</code>. It is the only asset on the <a href="https://github.com/a6gitti/dawlunix-site/releases/tag/v1.0.0-beta15">v1.0.0-beta15</a> pre-release.</p>
         <h3>Install</h3>
-        <pre class="command"><code>sudo apt install ./dawlunix_1.0.0.beta14_amd64.deb</code></pre>
+        <pre class="command"><code>sudo apt install ./dawlunix_1.0.0.beta15_amd64.deb</code></pre>
         <p>apt may pull in Wine as a Recommends. To skip it:</p>
-        <pre class="command"><code>sudo apt install --no-install-recommends ./dawlunix_1.0.0.beta14_amd64.deb</code></pre>
+        <pre class="command"><code>sudo apt install --no-install-recommends ./dawlunix_1.0.0.beta15_amd64.deb</code></pre>
         <p>Skipping recommended packages also skips <code>lame</code>. Install <code>lame</code> separately if you want MP3 export.</p>
         <h3>Uninstall</h3>
         <pre class="command"><code>sudo apt remove dawlunix</code></pre>
