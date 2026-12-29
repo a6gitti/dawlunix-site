@@ -176,8 +176,14 @@
     <section id="screenshots" class="band" aria-label="Screenshots">
       <div class="wrap">
         <p class="kicker">Screenshots</p>
-        <p class="section-lead">Explore dWaver in beta 23 and the demo arrangement in beta 9. On a phone, swipe sideways inside each frame.</p>
+        <p class="section-lead">Explore playlist automation in beta 24, the dWaver synth and the demo arrangement. On a phone, swipe sideways inside each frame.</p>
         <div class="shots">
+          <figure id="automation">
+            <div class="frame" tabindex="0">
+              <img src="images/screenshot-automation.png" width="1450" height="900" alt="DawLunix beta 24 with the Bass volume curve open above the playlist and colour-coded automation on the Bass, Keys and Lead tracks.">
+            </div>
+            <figcaption><strong>Playlist automation</strong> — Click <strong>A</strong> on a track, enable <strong>WRITE</strong> and press Play. Move a fader or knob, then drag the recorded points to fine-tune the curve. Hold <kbd>Shift</kbd> to snap to sixteenth notes.</figcaption>
+          </figure>
           <figure id="dwaver-library">
             <div class="frame" tabindex="0">
               <img src="images/screenshot-dwaver-library.png" width="1160" height="714" alt="The dWaver library with the Growl folder open and a preview of the selected wavetable on oscillator A.">
@@ -215,31 +221,31 @@
     <!-- ========== DOWNLOAD ========== -->
     <!--
       The .deb is a GitHub Release asset, not a file in this repository.
-      The package version is 1.0.0~beta23. The hosted filename is
-      dawlunix_1.0.0.beta23_amd64.deb. This release's only asset is that file.
+      The package version is 1.0.0~beta24. The hosted filename is
+      dawlunix_1.0.0.beta24_amd64.deb. This release's only asset is that file.
       Install commands use that filename.
     -->
 
     <section id="download" class="band" aria-labelledby="download-title">
       <div class="wrap narrow">
         <p class="kicker">Download</p>
-        <h2 id="download-title">DawLunix 1.0.0 beta 23</h2>
+        <h2 id="download-title">DawLunix 1.0.0 beta 24</h2>
         <p class="beta-notice" role="note"><strong>Beta.</strong> Expect bugs. Keep backups of your projects.</p>
-        <p><strong>New in beta 23</strong> — Import your own WAV files, ZIP archives or entire folders into <a href="#dwaver-library">dWaver’s new wavetable library</a>. Pick a different table for each oscillator. Projects and presets remember both choices, so keep the original files in place.</p>
+        <p><strong>New in beta 24</strong> — <a href="#automation">Record and draw automation</a> for mixer volume, pan and supported controls in dWaver, dLuxus, dSynth and 11 mixer effects. Undo a whole take or a single edit. Curves stay with your project and carry through to the master export.</p>
         <p class="download-actions">
-          <a class="button" href="https://github.com/a6gitti/dawlunix-site/releases/download/v1.0.0-beta23/dawlunix_1.0.0.beta23_amd64.deb">Download DawLunix 1.0.0 beta 23 (.deb)</a>
+          <a class="button" href="https://github.com/a6gitti/dawlunix-site/releases/download/v1.0.0-beta24/dawlunix_1.0.0.beta24_amd64.deb">Download DawLunix 1.0.0 beta 24 (.deb)</a>
         </p>
         <p class="aside">Wine is optional. You only need it if you want to use Windows VST3 plugins through yabridge.</p>
         <p>DawLunix runs fully without Wine: dSynth, drums, the mixer, export, and native Linux VST3s such as Surge XT.</p>
         <h3>Supported systems</h3>
         <p>Ubuntu 24.04 (amd64). This build requires glibc 2.38 or newer.</p>
         <h3>Checksum</h3>
-        <p class="checksum">sha256 <code>1b4eddf6d873736adf4030e34bb80f0f9dccaddd261fde1cf464ca5ec403ea17</code></p>
-        <p>The file is 92,412,664 bytes. The hosted name is <code>dawlunix_1.0.0.beta23_amd64.deb</code>. The package version is <code>1.0.0~beta23</code>. It is the only asset on the <a href="https://github.com/a6gitti/dawlunix-site/releases/tag/v1.0.0-beta23">v1.0.0-beta23</a> pre-release.</p>
+        <p class="checksum">sha256 <code>035770d7c250c397203176eef06f77d67e9d2c5e2fc6bacceb606d7b19b4ab14</code></p>
+        <p>The file is 92,480,520 bytes. The hosted name is <code>dawlunix_1.0.0.beta24_amd64.deb</code>. The package version is <code>1.0.0~beta24</code>. It is the only asset on the <a href="https://github.com/a6gitti/dawlunix-site/releases/tag/v1.0.0-beta24">v1.0.0-beta24</a> pre-release.</p>
         <h3>Install</h3>
-        <pre class="command"><code>sudo apt install ./dawlunix_1.0.0.beta23_amd64.deb</code></pre>
+        <pre class="command"><code>sudo apt install ./dawlunix_1.0.0.beta24_amd64.deb</code></pre>
         <p>apt may pull in Wine as a Recommends. To skip it:</p>
-        <pre class="command"><code>sudo apt install --no-install-recommends ./dawlunix_1.0.0.beta23_amd64.deb</code></pre>
+        <pre class="command"><code>sudo apt install --no-install-recommends ./dawlunix_1.0.0.beta24_amd64.deb</code></pre>
       </div>
     </section>
   </main>
