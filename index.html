@@ -115,12 +115,13 @@
             <p>Double-click an audio clip for a live editor: pitch (±24 semitones), reverse, pan, low/high cut filter, gain, and draggable fade in/out handles.</p>
           </article>
 
-          <!-- dSynth and dLuxus -->
+          <!-- dSynth, dLuxus and dWaver -->
           <article class="card">
-            <h3>dSynth and dLuxus</h3>
+            <h3>dSynth, dLuxus and dWaver</h3>
             <p>dSynth is the built-in sampler, one on each playlist track. It opens from the <strong>dS</strong> button. A factory bank of eight sounds is already there: 808morphC, alienmorphC, bassmorphC, coolshiC, morphC, pluckC, poizC, and stringC.</p>
             <p>The Sampler row imports your own WAV, AIFF, FLAC, or MP3. Each source can be included, locked, muted, or soloed. Attack, decay, sustain, release, pitch, low cut, and high cut shape the tone. Generate blends the included sources, and Undo steps back.</p>
             <p><strong>dLuxus</strong> is the second built-in instrument: a six-oscillator synth with a filter and full FX chain, an arpeggiator, a scope with meters, a randomizer, and 20 factory presets.</p>
+            <p><a href="#dwaver"><strong>dWaver</strong></a> gives you two wavetable oscillators, a sub oscillator and noise. Start with one of 42 presets or build a sound from scratch and save it under your own name.</p>
           </article>
 
           <!-- Drum kit -->
@@ -140,7 +141,7 @@
           <!-- VST3 -->
           <article class="card">
             <h3>VST3 instruments</h3>
-            <p>A playlist track can play dSynth, dLuxus, or a Linux VST3 instrument. The picker scans <code>~/.vst3</code>, <code>/usr/lib/vst3</code>, and <code>/usr/local/lib/vst3</code>.</p>
+            <p>A playlist track can play dSynth, dLuxus, dWaver, dMod, dFont or a Linux VST3 instrument. The picker scans <code>~/.vst3</code>, <code>/usr/lib/vst3</code>, and <code>/usr/local/lib/vst3</code>.</p>
             <p>The project file stores the plugin file and its state, so the instrument comes back with the song. Surge XT is one instrument that format is written to remember. Windows VST3 plugins use <a href="#yabridge">yabridge</a>.</p>
           </article>
 
@@ -202,8 +203,14 @@
     <section id="screenshots" class="band" aria-label="Screenshots">
       <div class="wrap">
         <p class="kicker">Screenshots</p>
-        <p class="section-lead">Captured from DawLunix 1.0.0 beta 9 while it plays the demo arrangement. On a phone, swipe a wide picture sideways inside its frame.</p>
+        <p class="section-lead">Explore dWaver in beta 22.1 and the demo arrangement in beta 9. On a phone, swipe sideways inside each frame.</p>
         <div class="shots">
+          <figure id="dwaver">
+            <div class="frame" tabindex="0">
+              <img src="images/screenshot-dwaver.png" width="1160" height="714" alt="dWaver with the Solar Crown lead preset selected, two green wavetable displays, a draggable ADSR envelope, a live waveform and a keyboard.">
+            </div>
+            <figcaption><strong>dWaver · Wavetable synth</strong> — Blend two wavetables, drag the envelope points to shape each note and sync filter sweeps to the beat. Watch the waveform change as you play.</figcaption>
+          </figure>
           <figure>
             <div class="frame" tabindex="0">
               <img src="images/screenshot-arrangement.png" width="1450" height="800" alt="DawLunix arrangement window: the drum grid playing a beat, ten mixer strips with dShine, dBoom and a maximizer loaded, and playlist tracks Bass, Keys, Lead and Perc with audio and MIDI clips running under the playhead.">
@@ -229,31 +236,33 @@
     <!-- ========== DOWNLOAD ========== -->
     <!--
       The .deb is a GitHub Release asset, not a file in this repository.
-      The package version is 1.0.0~beta21. The hosted filename is
-      dawlunix_1.0.0.beta21_amd64.deb. This release's only asset is that file.
+      The package version is 1.0.0~beta22.1. The hosted filename is
+      dawlunix_1.0.0.beta22.1_amd64.deb. This release's only asset is that file.
       Install commands use that filename.
     -->
 
     <section id="download" class="band" aria-labelledby="download-title">
       <div class="wrap narrow">
         <p class="kicker">Download</p>
-        <h2 id="download-title">DawLunix 1.0.0 beta 21</h2>
+        <h2 id="download-title">DawLunix 1.0.0 beta 22.1</h2>
         <p class="beta-notice" role="note"><strong>Beta.</strong> Expect bugs. Keep backups of your projects.</p>
-        <p><strong>New in beta 21.</strong> <strong>Soundfont pitch: every note plays its own pitch now.</strong> Two engine bugs conspired to flatten melody: a units error transposed notes by semitones-instead-of-cents (the "C5 and B4 sound the same" report), and the key-number substitution generator defaulted to "force note 0" instead of off. Verified by a new test that saves a pure-sine font through our writer, re-loads it, and checks -12/-5/0/+4/+7 semitone transpositions measure true. Also fixed: <strong>soundfont envelopes</strong> in zones that don't specify attack/hold/decay/release times get instant envelopes (the spec default) instead of 1-second slugs. Everything from earlier betas stays: <strong>dMod</strong> canvas edits that no longer gape running effects and a flanger that actually flanges; <strong>soundfont auto-leveling</strong> to -6&nbsp;dBFS per preset; the <strong>dFont window's ADSR row</strong>; zombie-voice and loop-clamp playback fixes; <strong>dFont Studio</strong>; <strong>dFont</strong> with MuseScore General + GeneralUser GS baked in; <strong>dMod, the Lunix modular</strong> (F10); <strong>the transparent master limiter</strong>; resize tracks vertically; resize MIDI clips (Alt = free length); click-to-preview sounds; the clip editor's Volume fader; dShine and dBoom; the dLuxus synth; and professional 320 kbps CBR MP3 / broadcast WAV masters.</p>
+        <p><strong>New in beta 22.1</strong> — Meet <a href="#dwaver">dWaver</a>, the built-in wavetable synth. Reopening the editor keeps your sound intact. Use <strong>Recover</strong> to bring back up to 32 recent edits, even after restarting DawLunix.</p>
         <p class="download-actions">
-          <a class="button" href="https://github.com/a6gitti/dawlunix-site/releases/download/v1.0.0-beta21/dawlunix_1.0.0.beta21_amd64.deb">Download DawLunix 1.0.0 beta 21 (.deb)</a>
+          <a class="button" href="https://github.com/a6gitti/dawlunix-site/releases/download/v1.0.0-beta22.1/dawlunix_1.0.0.beta22.1_amd64.deb">Download DawLunix 1.0.0 beta 22.1 (.deb)</a>
         </p>
         <p class="aside">Wine is optional. You only need it if you want to use Windows VST3 plugins through yabridge.</p>
         <p>DawLunix runs fully without Wine: dSynth, drums, the mixer, export, and native Linux VST3s such as Surge XT.</p>
         <h3>Supported systems</h3>
-        <p>Ubuntu 22.04 and 24.04, amd64. Built on Ubuntu 22.04.</p>
+        <p>Ubuntu 24.04 (amd64). This build requires glibc 2.38 or newer.</p>
         <h3>Checksum</h3>
-        <p class="checksum">sha256 <code>7410df04127383e8947eb3deb0f7d2857bab85ce4bd32088886238c7dccecb13</code></p>
-        <p>The file is 92,289,246 bytes. The hosted name is <code>dawlunix_1.0.0.beta21_amd64.deb</code>. The package version is <code>1.0.0~beta21</code>. It is the only asset on the <a href="https://github.com/a6gitti/dawlunix-site/releases/tag/v1.0.0-beta21">v1.0.0-beta21</a> pre-release.</p>
+        <p class="checksum">sha256 <code>3d5195ef64f13be5ac2e18bb3bd4ac180ee3f0c82d36bdf50116685bf943800f</code></p>
+        <p>The file is 92,383,914 bytes. The hosted name is <code>dawlunix_1.0.0.beta22.1_amd64.deb</code>. The package version is <code>1.0.0~beta22.1</code>. It is the only asset on the <a href="https://github.com/a6gitti/dawlunix-site/releases/tag/v1.0.0-beta22.1">v1.0.0-beta22.1</a> pre-release.</p>
         <h3>Install</h3>
-        <pre class="command"><code>sudo apt install ./dawlunix_1.0.0.beta21_amd64.deb</code></pre>
+        <pre class="command"><code>sudo apt install ./dawlunix_1.0.0.beta22.1_amd64.deb</code></pre>
         <p>apt may pull in Wine as a Recommends. To skip it:</p>
-        <pre class="command"><code>sudo apt install --no-install-recommends ./dawlunix_1.0.0.beta21_amd64.deb</code></pre></section>
+        <pre class="command"><code>sudo apt install --no-install-recommends ./dawlunix_1.0.0.beta22.1_amd64.deb</code></pre>
+      </div>
+    </section>
   </main>
 
   <!-- ========== FOOTER ========== -->
