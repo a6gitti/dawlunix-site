@@ -4,154 +4,109 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="DawLunix is a native, lightweight Linux DAW for making beats.">
-  <meta name="theme-color" content="#121212">
+  <meta name="theme-color" content="#0b100e">
   <title>DawLunix — a Linux DAW for beat makers</title>
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
   <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/style.css?v=27">
   <script src="js/stars.js" defer></script>
-  <!--
-    TAGLINES
-    The line on the page is the default. Swap the text in p.tagline if you want another.
-    1. Made by a beat maker, for beat makers.
-    2. A Linux DAW that stays out of the way of the beat.
-    3. Sequence, sample, and bounce without leaving Linux.
-    4. Native on Linux, built for the next loop.
-  -->
+  <script src="js/gallery.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#content">Skip to content</a>
-
-  <!-- ========== HEADER ========== -->
-  <header class="site-header">
-    <div class="wrap header-bar">
-      <a class="brand" href="#content">
-        <img src="images/logo.png" alt="" width="256" height="256">
-        <span>DawLunix</span>
-      </a>
-      <nav aria-label="Page">
-        <a href="#vision">Vision</a>
-        <a href="#features">Features</a>
-        <a href="#screenshots">Screenshots</a>
-        <a href="#download">Download</a>
-      </nav>
-    </div>
-  </header>
-
-  <main id="content">
-    <!-- ========== HERO ========== -->
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="wrap hero-grid">
-        <img class="hero-logo" src="images/logo.png" alt="DawLunix logo" width="256" height="256">
-        <div>
-          <p class="kicker">Native Linux DAW</p>
-          <h1 id="hero-title">DawLunix <span class="badge">Beta</span></h1>
-          <p class="tagline">Made by a beat maker, for beat makers.</p>
-          <p class="lead">Arrange on the playlist, write the part in the piano roll, and bounce a mix when the idea is finished. One window, built to stay light.</p>
-          <p class="hero-actions">
-            <a class="button" href="#features">See the features</a>
-            <a class="button button-quiet" href="#screenshots">Screenshots</a>
-            <a class="star" id="star-link" href="https://github.com/a6gitti/dawlunix-site" aria-label="Star DawLunix on GitHub">
+  <header>
+    <a class="brand" href="#content"><img src="images/logo.png" width="38" height="38" alt="">DawLunix</a>
+    <nav aria-label="Main">
+      <a href="#screenshots">Screenshots</a>
+      <a href="#install">Install</a>
+      <a class="star" id="star-link" href="https://github.com/a6gitti/dawlunix-site" aria-label="Star DawLunix on GitHub">
               <svg class="star-icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false">
                 <path fill="currentColor" d="M8 .9l1.85 3.75 4.14.6-3 2.92.71 4.12L8 10.4l-3.7 1.89.71-4.12-3-2.92 4.14-.6L8 .9z"/>
               </svg>
               <span class="star-label">Star on GitHub</span>
               <span class="star-count" hidden></span>
             </a>
-          </p>
-        </div>
+    </nav>
+  </header>
+  <main id="content">
+    <section class="hero" id="download" aria-label="Download">
+      <div id="vision">
+        <h1>Daw<span>Lunix</span></h1>
+        <p>A lightweight Linux DAW for beat makers.</p>
+      </div>
+      <div class="action">
+        <a class="button" href="https://github.com/a6gitti/dawlunix-site/releases/download/v1.0.0-beta27/dawlunix_1.0.0.beta27_amd64.deb">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
+          Download beta 27
+        </a>
+        <small>Ubuntu 24.04 · amd64 · .deb · 92.6 MB</small>
       </div>
     </section>
-
-    <!-- ========== VISION ========== -->
-    <section id="vision" class="band" aria-labelledby="vision-title">
-      <div class="wrap narrow">
-        <p class="kicker">Vision</p>
-        <h2 id="vision-title">A native, lightweight Linux DAW for making beats fast.</h2>
-        <p>DawLunix is a normal Linux application. The drum grid, the playlist, the piano roll, and the mixer live in the same window, so a beat can start without a pile of setup. It is aimed at people who want to work quickly and hear the idea back as audio.</p>
-      </div>
+    <section id="features" aria-label="What's new">
+      <a href="https://github.com/a6gitti/dawlunix-site/releases/tag/v1.0.0-beta27">New in beta 27 ↗</a>
+      <p>Freeze tracks to save CPU across sessions. Unfreeze to edit, bounce MIDI to audio in place or consolidate clips. Renders keep instrument automation and up to 10 seconds of tails. Mixer effects stay editable. Undo or redo any step.</p>
     </section>
-
-    <!-- ========== FEATURES ========== -->
-    <section id="features" class="band" aria-label="Features">
-      <div class="wrap">
-        <p class="kicker">Features</p>
-        <div class="cards">
-
-          <!-- Playlist and piano roll -->
-          <article class="card">
-            <h3>Playlist and piano roll</h3>
-            <p>The playlist is the arrangement. Tracks can be renamed, another lane can be added, and the lane list scrolls when it grows. The timeline scrolls sideways out to bar 300.</p>
-            <p>MIDI clips and imported WAV or MP3 audio sit on the same lanes. Open the piano roll and the notes belong to that clip: move a note and the playlist stays in step with it. <kbd>Ctrl</kbd>+drag draws a selection box in the playlist or the piano roll. <kbd>Shift</kbd>+drag on a note duplicates it. <kbd>C</kbd> cuts the selected clip at the playhead. <kbd>S</kbd> toggles stretch on the selected clip. Hold <kbd>Alt</kbd> and drag to place a clip anywhere — no grid snapping.</p>
-            <p>Drag a MIDI clip's right edge (from the middle down) to change its length — snapped to the grid, or hold <kbd>Alt</kbd> to size it freely. Shortening never deletes notes: anything past the end stays quiet until the edge comes back. Drag the boundary below a track row to make that track taller or shorter (40–210 px) — heights undo and save with the project.</p>
-            <p>Drag the lower-right edge to stretch audio without changing pitch. Double-click for pitch (±24 semitones), reverse, pan, filters and gain. Enable <strong>Keep length</strong> to shift pitch independently. Drag the top corners for fades.</p>
-          </article>
-
-          <!-- dSynth, dLuxus and dWaver -->
-          <article class="card">
-            <h3>dSynth, dLuxus and dWaver</h3>
-            <p>dSynth is the built-in sampler, one on each playlist track. It opens from the <strong>dS</strong> button. A factory bank of eight sounds is already there: 808morphC, alienmorphC, bassmorphC, coolshiC, morphC, pluckC, poizC, and stringC.</p>
-            <p>The Sampler row imports your own WAV, AIFF, FLAC, or MP3. Each source can be included, locked, muted, or soloed. Attack, decay, sustain, release, pitch, low cut, and high cut shape the tone. Generate blends the included sources, and Undo steps back.</p>
-            <p><strong>dLuxus</strong> is the second built-in instrument: a six-oscillator synth with a filter and full FX chain, an arpeggiator, a scope with meters, a randomizer, and 20 factory presets.</p>
-            <p><a href="#dwaver"><strong>dWaver</strong></a> gives you two wavetable oscillators, a sub oscillator and noise. Start with one of 42 presets or build a sound from scratch and save it under your own name. Use <strong>Recover</strong> to bring back up to 32 recent edits, even after restarting DawLunix.</p>
-          </article>
-
-          <!-- Drum kit -->
-          <article class="card">
-            <h3>Drum kit</h3>
-            <p>Four rows: kick, snare, hi-hat, and open hat. Each one starts from a built-in sample, and each row can load a different WAV, AIFF, FLAC, or MP3. The grid is sixteen steps.</p>
-            <p>Commit to Playlist bounces the grid into an audio clip on the first track, at the playhead. Clear Grid wipes the steps.</p>
-          </article>
-
-          <!-- Mixer -->
-          <article class="card">
-            <h3>Mixer</h3>
-            <p>Ten channel strips plus a master. Every strip has a fader, pan, mute, solo, and a meter, and six plugin slots. Each fader shows a dB readout: drag the bubble, double-click to reset to 0 dB, <kbd>Ctrl</kbd>+drag for a finer move, or type a value. <kbd>F9</kbd> shows or hides the mixer. It docks in the window, under the piano roll. The highlighted track header and its mixer strip stay in step.</p>
-            <p>The stock plugins: EQ, Compressor, Reverb, Echo/Delay, Maximizer, Halftime (a tempo-synced tape-style slowdown), Tune (live pitch correction), DEQ-5 (five-band dynamic EQ), dTravela (a time-travel pad), dDuck (sidechain ducking), <strong>dShine</strong> (the exciter: lifts the highs and the transients, from subtle to maxed) and <strong>dBoom</strong> (the bass booster: pick the band, boost it, warm it with saturation).</p>
-          </article>
-
-          <!-- VST3 -->
-          <article class="card">
-            <h3>VST3 instruments</h3>
-            <p>A playlist track can play dSynth, dLuxus, dWaver, dMod, dFont or a Linux VST3 instrument. The picker scans <code>~/.vst3</code>, <code>/usr/lib/vst3</code>, and <code>/usr/local/lib/vst3</code>.</p>
-            <p>The project file stores the plugin file and its state, so the instrument comes back with the song. Surge XT is one instrument that format is written to remember. Windows VST3 plugins use <a href="#yabridge">yabridge</a>.</p>
-          </article>
-
-          <!-- Export -->
-          <article class="card">
-            <h3>WAV, MP3, and stems</h3>
-            <p>Export bounces the song from a small window. Master WAV is 24-bit broadcast WAV with metadata. Master MP3 is a professional 320 kbps CBR with ID3 tags, there when the <code>lame</code> encoder is installed. All stems writes a 24-bit WAV for each playlist track that has a clip. Exports can be cancelled while they run.</p>
-            <p>Files are named from the project and saved in <code>Documents/DawLunix</code>, inside a folder called after the project.</p>
-          </article>
-
-          <!-- Drag and drop -->
-          <article class="card card-wide">
-            <h3>Drag and drop</h3>
-            <p>Drag WAV or MP3 audio from the file manager onto a playlist lane or a drum row. Drops work on Wayland and X11: the GNOME Wayland session and Xorg.</p>
-            <p>The sidebar's own list previews on click: click a sound to hear it (up to two seconds, click again to stop), then drag it wherever it belongs.</p>
-          </article>
-
-          <!-- yabridge -->
-          <article class="card card-wide" id="yabridge">
-            <h3>Windows VST3 plugins via yabridge</h3>
-            <p>Windows VST3 plugins load through yabridge. They are scanned out of process, with a timeout, and loaded in the background.</p>
-            <p>The bundled yabridge is 5.1.1. It hosts 64-bit plugins only. The 32-bit host is not included.</p>
-            <h4>Setup</h4>
-            <p class="aside">Wine is optional. You only need it if you want to use Windows VST3 plugins through yabridge.</p>
-            <ol class="steps">
-              <li>Install wine, or wine-staging.</li>
-              <li><pre class="command"><code>/usr/lib/dawlunix/yabridge/yabridgectl add &lt;your Windows VST3 folder&gt;</code></pre></li>
-              <li><pre class="command"><code>/usr/lib/dawlunix/yabridge/yabridgectl sync</code></pre></li>
-              <li>Rescan in DawLunix.</li>
-            </ol>
-          </article>
-
-          <!-- Shortcuts -->
-          <article class="card card-wide">
-            <h3>Keyboard shortcuts</h3>
-            <p>These work while the main window has the keyboard. dSynth is its own window and keeps its note keys.</p>
-            <ul class="keys">
+    <section id="screenshots" aria-label="Screenshots">
+      <nav aria-label="Choose a screenshot">
+        <a href="#freeze">Freeze Track</a>
+        <a href="#dslicer">dSlicer</a>
+        <a href="#piano-roll">Piano roll</a>
+        <a href="#automation">Automation</a>
+        <a href="#dwaver">dWaver</a>
+        <a href="#dwaver-library">Wavetables</a>
+        <a href="#arrangement">Playlist</a>
+        <a href="#plugins">Mixer</a>
+      </nav>
+      <figure id="freeze">
+        <a href="images/screenshot-freeze.png" aria-label="View Freeze Track full size"><img src="images/screenshot-freeze.png" width="1450" height="800" alt="The Frozen badge on track 1 beside the original dSlicer MIDI notes."></a>
+        <figcaption>Click ••• beside a track name to freeze it. Click Frozen to unfreeze.</figcaption>
+      </figure>
+      <figure id="dslicer">
+        <a href="images/screenshot-dslicer.png" aria-label="View dSlicer full size"><img src="images/screenshot-dslicer.png" width="900" height="530" alt="Eight slices mapped to MIDI notes C2 through G2."></a>
+        <figcaption>Slice a loop by ear, on a grid or at transients, then send it to the piano roll.</figcaption>
+      </figure>
+      <figure id="piano-roll">
+        <a href="images/screenshot-piano-roll-beta25.png" aria-label="View Piano roll full size"><img src="images/screenshot-piano-roll-beta25.png" width="1450" height="800" alt="The chord generator and an F-sharp minor progression."></a>
+        <figcaption>Generate chords, preview voicings and edit individual notes.</figcaption>
+      </figure>
+      <figure id="automation">
+        <a href="images/screenshot-automation.png" aria-label="View Automation full size"><img src="images/screenshot-automation.png" width="1450" height="900" alt="Colour-coded automation lanes on three tracks."></a>
+        <figcaption>Record a fader move and drag the points to refine it.</figcaption>
+      </figure>
+      <figure id="dwaver">
+        <a href="images/screenshot-dwaver.png" aria-label="View dWaver full size"><img src="images/screenshot-dwaver.png" width="1160" height="714" alt="Two wavetable oscillators, envelopes and effects in dWaver."></a>
+        <figcaption>Blend wavetables and sync filter sweeps to the beat.</figcaption>
+      </figure>
+      <figure id="dwaver-library">
+        <a href="images/screenshot-dwaver-library.png" aria-label="View Wavetables full size"><img src="images/screenshot-dwaver-library.png" width="1160" height="714" alt="The dWaver browser with Growl selected."></a>
+        <figcaption>Import your own wavetable folders. The Core library shown is available separately.</figcaption>
+      </figure>
+      <figure id="arrangement">
+        <a href="images/screenshot-arrangement.png" aria-label="View Playlist full size"><img src="images/screenshot-arrangement.png" width="1450" height="800" alt="Drum grid, mixer and playlist in one window."></a>
+        <figcaption>Arrange audio and MIDI, stretch loops and crossfade clips. Export WAV, MP3 or stems.</figcaption>
+      </figure>
+      <figure id="plugins">
+        <a href="images/screenshot-plugins.png" aria-label="View Mixer full size"><img src="images/screenshot-plugins.png" width="1450" height="800" alt="The dBoom bass effect above the mixer."></a>
+        <figcaption>Shape each channel with built-in effects and mix down through the master strip.</figcaption>
+      </figure>
+    </section>
+    <details id="install">
+      <summary>Install on Ubuntu</summary>
+      <p>Back up your projects before trying the beta. Run this in your download folder.</p>
+      <pre><code>sudo apt install ./dawlunix_1.0.0.beta27_amd64.deb</code></pre>
+      <p>Requires glibc 2.38 or newer. To skip Wine and other optional packages, add <code>--no-install-recommends</code> after <code>install</code>.</p>
+      <p>SHA-256 <code>dd8c411478da78aac5214b7300629ae571f3600b4fc89ffc96acf3201a806ee4</code></p>
+    </details>
+    <details id="yabridge">
+      <summary>VST3 plugins</summary>
+      <p>Linux VST3 instruments run natively. For 64-bit Windows VST3 plugins, install Wine or Wine Staging, run these commands with your plugin folder and rescan in DawLunix.</p>
+      <pre><code>/usr/lib/dawlunix/yabridge/yabridgectl add "/path/to/VST3"
+/usr/lib/dawlunix/yabridge/yabridgectl sync</code></pre>
+    </details>
+    <details>
+      <summary>Keyboard shortcuts</summary>
+      <ul class="keys">
               <li><kbd>Space</kbd> <span>Play or pause</span></li>
               <li><kbd>Enter</kbd> <span>Stop and rewind the playhead to the start</span></li>
               <li><kbd>C</kbd> <span>Cut the selected clip at the playhead</span></li>
@@ -167,107 +122,11 @@
               <li><kbd>F9</kbd> <span>Show or hide the mixer</span></li>
               <li><kbd>Escape</kbd> <span>Clear a selection. Also closes a track rename or a plugin popup, then asks whether to quit.</span></li>
             </ul>
-            <p>With the mouse: hold <kbd>Alt</kbd> and drag a clip to place it anywhere without grid snapping (release without <kbd>Alt</kbd> and it lands back on the 16th-note grid). Double-click an audio clip to open its editor.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ========== SCREENSHOTS ========== -->
-    <section id="screenshots" class="band" aria-label="Screenshots">
-      <div class="wrap">
-        <p class="kicker">Screenshots</p>
-        <p class="section-lead">Explore dSlicer, the piano roll, playlist automation and dWaver. On a phone, swipe sideways inside each frame.</p>
-        <div class="shots">
-          <figure id="dslicer">
-            <div class="frame" tabindex="0">
-              <img src="images/screenshot-dslicer.png" width="900" height="530" alt="dSlicer with a 120 BPM loop split into eight MIDI notes from C2 to G2. The first slice is selected above the pitch, gain, cutoff and ADSR controls.">
-            </div>
-            <figcaption><strong>dSlicer</strong> — Slice a loop by transient, on a grid or by hand. Adjust pitch, gain, filter, ADSR and reverse per slice. Play via MIDI or click <strong>Send to Piano Roll</strong>.</figcaption>
-          </figure>
-          <figure id="piano-roll">
-            <div class="frame" tabindex="0">
-              <img src="images/screenshot-piano-roll-beta25.png" width="1450" height="800" alt="DawLunix beta 25 showing the chord generator in F-sharp minor and four seventh chords laid out as editable green MIDI notes in the piano roll.">
-            </div>
-            <figcaption><strong>Piano Roll 2.0 · Chord generator</strong> — Pick a scale, click <strong>Suggest</strong> and preview the progression. Choose <strong>Smooth</strong> to keep notes close between chords, then click <strong>Insert MIDI</strong> to edit individual notes.</figcaption>
-          </figure>
-          <figure id="automation">
-            <div class="frame" tabindex="0">
-              <img src="images/screenshot-automation.png" width="1450" height="900" alt="DawLunix beta 24 with the Bass volume curve open above the playlist and colour-coded automation on the Bass, Keys and Lead tracks.">
-            </div>
-            <figcaption><strong>Playlist automation</strong> — Click <strong>A</strong> on a track, enable <strong>WRITE</strong> and press Play. Move a fader or knob, then drag the recorded points to fine-tune the curve. Hold <kbd>Shift</kbd> to snap to sixteenth notes.</figcaption>
-          </figure>
-          <figure id="dwaver-library">
-            <div class="frame" tabindex="0">
-              <img src="images/screenshot-dwaver-library.png" width="1160" height="714" alt="The dWaver library with the Growl folder open and a preview of the selected wavetable on oscillator A.">
-            </div>
-            <figcaption><strong>dWaver · Wavetable library</strong> — Click the wavetable name on either oscillator to browse folders, search and audition sounds. Turn Position to move through the frames. The Echo Sound Works Core pack shown here is available separately.</figcaption>
-          </figure>
-          <figure id="dwaver">
-            <div class="frame" tabindex="0">
-              <img src="images/screenshot-dwaver.png" width="1160" height="714" alt="dWaver with the Solar Crown lead preset selected, two green wavetable displays, a draggable ADSR envelope, a live waveform and a keyboard.">
-            </div>
-            <figcaption><strong>dWaver · Wavetable synth</strong> — Blend two wavetables, drag the envelope points to shape each note and sync filter sweeps to the beat. Watch the waveform change as you play.</figcaption>
-          </figure>
-          <figure>
-            <div class="frame" tabindex="0">
-              <img src="images/screenshot-arrangement.png" width="1450" height="800" alt="DawLunix arrangement window: the drum grid playing a beat, ten mixer strips with dShine, dBoom and a maximizer loaded, and playlist tracks Bass, Keys, Lead and Perc with audio and MIDI clips running under the playhead.">
-            </div>
-            <figcaption>The whole window playing the demo beat: drum grid, mixer strips with dShine and dBoom in their slots, and the playlist running under the playhead.</figcaption>
-          </figure>
-          <figure>
-            <div class="frame" tabindex="0">
-              <img src="images/screenshot-plugins.png" width="1450" height="800" alt="DawLunix with the dBoom bass booster popup open over the Keys strip: Freq, Boost, Sat, Rumble and Mix knobs and a green boosted-lows meter, with the playlist playing behind it.">
-            </div>
-            <figcaption>dBoom open on the Keys strip. The knobs sit over a live meter of the boosted lows; dShine opens the same way on the Bass strip.</figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
-
-    <!-- ========== DOWNLOAD ========== -->
-    <!--
-      The .deb is a GitHub Release asset, not a file in this repository.
-      The package version is 1.0.0~beta26. The hosted filename is
-      dawlunix_1.0.0.beta26_amd64.deb. This release's only asset is that file.
-      Install commands use that filename.
-    -->
-
-    <section id="download" class="band" aria-labelledby="download-title">
-      <div class="wrap narrow">
-        <p class="kicker">Download</p>
-        <h2 id="download-title">DawLunix 1.0.0 beta 26</h2>
-        <p class="beta-notice" role="note"><strong>Beta.</strong> Expect bugs. Keep backups of your projects.</p>
-        <p><strong>New in beta 26</strong> — <a href="#dslicer">dSlicer</a> turns loops into playable MIDI slices with tempo detection, sync, a moving playhead, undo/redo and embedded samples. <strong>Audio Clips 2.0</strong> adds independent stretch and pitch, crossfades and waveforms that reflect gain and fades.</p>
-        <p class="download-actions">
-          <a class="button" href="https://github.com/a6gitti/dawlunix-site/releases/download/v1.0.0-beta26/dawlunix_1.0.0.beta26_amd64.deb">Download DawLunix 1.0.0 beta 26 (.deb)</a>
-        </p>
-        <p class="aside">Wine is optional. You only need it if you want to use Windows VST3 plugins through yabridge.</p>
-        <p>DawLunix runs fully without Wine: dSynth, drums, the mixer, export, and native Linux VST3s such as Surge XT.</p>
-        <h3>Supported systems</h3>
-        <p>Ubuntu 24.04 (amd64). This build requires glibc 2.38 or newer.</p>
-        <h3>Checksum</h3>
-        <p class="checksum">sha256 <code>0484bacf670e8bc5440f5167cd1c7155ba93f4218600b77323a3802a5c000577</code></p>
-        <p>The file is 92,586,564 bytes. The hosted name is <code>dawlunix_1.0.0.beta26_amd64.deb</code>. The package version is <code>1.0.0~beta26</code>. It is the only asset on the <a href="https://github.com/a6gitti/dawlunix-site/releases/tag/v1.0.0-beta26">v1.0.0-beta26</a> pre-release.</p>
-        <h3>Install</h3>
-        <pre class="command"><code>sudo apt install ./dawlunix_1.0.0.beta26_amd64.deb</code></pre>
-        <p>apt may pull in Wine as a Recommends. To skip it:</p>
-        <pre class="command"><code>sudo apt install --no-install-recommends ./dawlunix_1.0.0.beta26_amd64.deb</code></pre>
-      </div>
-    </section>
+    </details>
   </main>
-
-  <!-- ========== FOOTER ========== -->
-  <footer class="site-footer">
-    <div class="wrap">
-      <p><strong>DawLunix</strong></p>
-      <p>Made by a beat maker, for beat makers.</p>
-      <p><a href="https://github.com/a6gitti">github.com/a6gitti</a></p>
-      <p><strong>Credits</strong></p>
-      <p>Built with <a href="https://juce.com/">JUCE 9</a>, the cross-platform C++ audio framework, dual-licensed under AGPLv3 and a commercial license. Its licence text is included in the package at <code>/usr/share/doc/dawlunix/juce-LICENSE</code>.</p>
-      <p>MP3 export uses <a href="https://lame.sourceforge.io/">LAME</a> (LGPL), installed as a recommended package.</p>
-      <p>yabridge 5.1.1 by Robbert van der Helm, GPL-3.0. <a href="https://github.com/robbert-vdh/yabridge">github.com/robbert-vdh/yabridge</a>. Its license is included in the package at <code>/usr/share/doc/dawlunix/yabridge-LICENSE</code>.</p>
-    </div>
+  <footer>
+    <a href="https://github.com/a6gitti">DawLunix by a6gitti</a>
+    <span>Built with <a href="https://juce.com/">JUCE 9</a> · <a href="https://lame.sourceforge.io/">LAME</a> · <a href="https://github.com/robbert-vdh/yabridge">yabridge 5.1.1 by Robbert van der Helm</a></span>
   </footer>
 </body>
 </html>
