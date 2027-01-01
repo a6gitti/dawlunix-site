@@ -36,22 +36,22 @@
         <p>A lightweight Linux DAW for beat makers.</p>
       </div>
       <div class="action">
-        <a class="button" href="https://github.com/a6gitti/dawlunix-site/releases/download/v1.0.0-beta28/dawlunix_1.0.0.beta28_amd64.deb">
+        <a class="button" href="https://github.com/a6gitti/dawlunix-site/releases/download/v1.0.0-beta29/dawlunix_1.0.0.beta29_amd64.deb">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
-          Download beta 28
+          Download beta 29
         </a>
         <small>Ubuntu 24.04 · amd64 · .deb · 92.6 MB</small>
       </div>
     </section>
     <section id="features" aria-label="What's new">
-      <a href="https://github.com/a6gitti/dawlunix-site/releases/tag/v1.0.0-beta28">New in beta 28 ↗</a>
-      <p>Mix 30 colour-coded channels with two shared FX returns and a pinned Master. Automate sends and stereo width, sidechain with improved dDuck and tame peaks with a soft clip limiter on each channel.</p>
+      <a href="https://github.com/a6gitti/dawlunix-site/releases/tag/v1.0.0-beta29">New in beta 29 ↗</a>
+      <p>Drag a Playlist clip into dSlicer 2.0 or use Send to dSlicer for a new track. Slice to MIDI turns each hit into an editable note with the original timing.</p>
     </section>
     <section id="screenshots" aria-label="Screenshots">
       <nav aria-label="Choose a screenshot">
+        <a href="#dslicer">dSlicer 2.0</a>
         <a href="#mixer">Mixer 2.0</a>
         <a href="#freeze">Freeze Track</a>
-        <a href="#dslicer">dSlicer</a>
         <a href="#piano-roll">Piano roll</a>
         <a href="#automation">Automation</a>
         <a href="#dwaver">dWaver</a>
@@ -59,6 +59,10 @@
         <a href="#arrangement">Playlist</a>
         <a href="#plugins">dBoom</a>
       </nav>
+      <figure id="dslicer">
+        <a href="images/screenshot-dslicer29.png" aria-label="View dSlicer 2.0 full size"><img src="images/screenshot-dslicer29.png" width="900" height="530" alt="dSlicer 2.0 with five slices mapped from C2 to E2, Mute source enabled and the Slice to MIDI button."></a>
+        <figcaption>Choose the edited clip or full recording. Mute source prevents double playback. Undo and redo both transfers and MIDI edits.</figcaption>
+      </figure>
       <figure id="mixer">
         <a href="images/screenshot-mixer28.png" aria-label="View Mixer 2.0 full size"><img src="images/screenshot-mixer28.png" width="1320" height="266" alt="Mixer 2.0 with eight colour-coded strips, reverb and delay returns, and Master pinned on the right."></a>
         <figcaption>Press F9 to mix. Effect menus open at the slot you click. Undo, redo and save your mix.</figcaption>
@@ -66,10 +70,6 @@
       <figure id="freeze">
         <a href="images/screenshot-freeze.png" aria-label="View Freeze Track full size"><img src="images/screenshot-freeze.png" width="1450" height="800" alt="The Frozen badge on track 1 beside the original dSlicer MIDI notes."></a>
         <figcaption>Click ••• beside a track name to freeze it. Click Frozen to unfreeze.</figcaption>
-      </figure>
-      <figure id="dslicer">
-        <a href="images/screenshot-dslicer.png" aria-label="View dSlicer full size"><img src="images/screenshot-dslicer.png" width="900" height="530" alt="Eight slices mapped to MIDI notes C2 through G2."></a>
-        <figcaption>Slice a loop by ear, on a grid or at transients, then send it to the piano roll.</figcaption>
       </figure>
       <figure id="piano-roll">
         <a href="images/screenshot-piano-roll-beta25.png" aria-label="View Piano roll full size"><img src="images/screenshot-piano-roll-beta25.png" width="1450" height="800" alt="The chord generator and an F-sharp minor progression."></a>
@@ -99,9 +99,9 @@
     <details id="install">
       <summary>Install on Ubuntu</summary>
       <p>Back up your projects before trying the beta. Run this in your download folder.</p>
-      <pre><code>sudo apt install ./dawlunix_1.0.0.beta28_amd64.deb</code></pre>
+      <pre><code>sudo apt install ./dawlunix_1.0.0.beta29_amd64.deb</code></pre>
       <p>Requires glibc 2.38 or newer. To skip Wine and other optional packages, add <code>--no-install-recommends</code> after <code>install</code>.</p>
-      <p>SHA-256 <code>a31dc7666bed9677dc5e49a49218491c4e9b98541d7dd8d82b8ac09bc76b76d9</code></p>
+      <p>SHA-256 <code>e969f1032c96e6e6e9238bac0db784ff374b0756caaf248f6a8e511d435fef15</code></p>
     </details>
     <details id="yabridge">
       <summary>VST3 plugins</summary>
