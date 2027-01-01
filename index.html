@@ -85,7 +85,7 @@
             <p>The playlist is the arrangement. Tracks can be renamed, another lane can be added, and the lane list scrolls when it grows. The timeline scrolls sideways out to bar 300.</p>
             <p>MIDI clips and imported WAV or MP3 audio sit on the same lanes. Open the piano roll and the notes belong to that clip: move a note and the playlist stays in step with it. <kbd>Ctrl</kbd>+drag draws a selection box in the playlist or the piano roll. <kbd>Shift</kbd>+drag on a note duplicates it. <kbd>C</kbd> cuts the selected clip at the playhead. <kbd>S</kbd> toggles stretch on the selected clip. Hold <kbd>Alt</kbd> and drag to place a clip anywhere — no grid snapping.</p>
             <p>Drag a MIDI clip's right edge (from the middle down) to change its length — snapped to the grid, or hold <kbd>Alt</kbd> to size it freely. Shortening never deletes notes: anything past the end stays quiet until the edge comes back. Drag the boundary below a track row to make that track taller or shorter (40–210 px) — heights undo and save with the project.</p>
-            <p>Double-click an audio clip for a live editor: pitch (±24 semitones), reverse, pan, low/high cut filter, gain, and draggable fade in/out handles.</p>
+            <p>Drag the lower-right edge to stretch audio without changing pitch. Double-click for pitch (±24 semitones), reverse, pan, filters and gain. Enable <strong>Keep length</strong> to shift pitch independently. Drag the top corners for fades.</p>
           </article>
 
           <!-- dSynth, dLuxus and dWaver -->
@@ -156,6 +156,7 @@
               <li><kbd>Enter</kbd> <span>Stop and rewind the playhead to the start</span></li>
               <li><kbd>C</kbd> <span>Cut the selected clip at the playhead</span></li>
               <li><kbd>S</kbd> <span>Toggle stretch on the selected clip</span></li>
+              <li><kbd>X</kbd> <span>Crossfade overlapping audio clips on the same track</span></li>
               <li><kbd>Ctrl</kbd><span class="plus">+</span><kbd>S</kbd> <span>Save. If the project is still Untitled, Settings opens so it can be named.</span></li>
               <li><kbd>Ctrl</kbd><span class="plus">+</span><kbd>Z</kbd> <span>Undo. The history is 40 steps.</span></li>
               <li><kbd>Ctrl</kbd><span class="plus">+</span><kbd>Shift</kbd><span class="plus">+</span><kbd>Z</kbd> <span>Redo. <kbd>Ctrl</kbd>+<kbd>Y</kbd> does the same.</span></li>
@@ -176,8 +177,14 @@
     <section id="screenshots" class="band" aria-label="Screenshots">
       <div class="wrap">
         <p class="kicker">Screenshots</p>
-        <p class="section-lead">Explore the new piano roll, playlist automation and dWaver. On a phone, swipe sideways inside each frame.</p>
+        <p class="section-lead">Explore dSlicer, the piano roll, playlist automation and dWaver. On a phone, swipe sideways inside each frame.</p>
         <div class="shots">
+          <figure id="dslicer">
+            <div class="frame" tabindex="0">
+              <img src="images/screenshot-dslicer.png" width="900" height="530" alt="dSlicer with a 120 BPM loop split into eight MIDI notes from C2 to G2. The first slice is selected above the pitch, gain, cutoff and ADSR controls.">
+            </div>
+            <figcaption><strong>dSlicer</strong> — Slice a loop by transient, on a grid or by hand. Adjust pitch, gain, filter, ADSR and reverse per slice. Play via MIDI or click <strong>Send to Piano Roll</strong>.</figcaption>
+          </figure>
           <figure id="piano-roll">
             <div class="frame" tabindex="0">
               <img src="images/screenshot-piano-roll-beta25.png" width="1450" height="800" alt="DawLunix beta 25 showing the chord generator in F-sharp minor and four seventh chords laid out as editable green MIDI notes in the piano roll.">
@@ -221,31 +228,31 @@
     <!-- ========== DOWNLOAD ========== -->
     <!--
       The .deb is a GitHub Release asset, not a file in this repository.
-      The package version is 1.0.0~beta25. The hosted filename is
-      dawlunix_1.0.0.beta25_amd64.deb. This release's only asset is that file.
+      The package version is 1.0.0~beta26. The hosted filename is
+      dawlunix_1.0.0.beta26_amd64.deb. This release's only asset is that file.
       Install commands use that filename.
     -->
 
     <section id="download" class="band" aria-labelledby="download-title">
       <div class="wrap narrow">
         <p class="kicker">Download</p>
-        <h2 id="download-title">DawLunix 1.0.0 beta 25</h2>
+        <h2 id="download-title">DawLunix 1.0.0 beta 26</h2>
         <p class="beta-notice" role="note"><strong>Beta.</strong> Expect bugs. Keep backups of your projects.</p>
-        <p><strong>New in beta 25</strong> — The resizable <a href="#piano-roll">piano roll</a> adds a chord generator, scale highlighting and lock, ghost notes, Humanize, Strum and Arp. <a href="#automation">Automation 2.0</a> adds curve bending, copy and paste, tempo-synced LFOs, right-click lane creation and support for selected VST3 parameters.</p>
+        <p><strong>New in beta 26</strong> — <a href="#dslicer">dSlicer</a> turns loops into playable MIDI slices with tempo detection, sync, a moving playhead, undo/redo and embedded samples. <strong>Audio Clips 2.0</strong> adds independent stretch and pitch, crossfades and waveforms that reflect gain and fades.</p>
         <p class="download-actions">
-          <a class="button" href="https://github.com/a6gitti/dawlunix-site/releases/download/v1.0.0-beta25/dawlunix_1.0.0.beta25_amd64.deb">Download DawLunix 1.0.0 beta 25 (.deb)</a>
+          <a class="button" href="https://github.com/a6gitti/dawlunix-site/releases/download/v1.0.0-beta26/dawlunix_1.0.0.beta26_amd64.deb">Download DawLunix 1.0.0 beta 26 (.deb)</a>
         </p>
         <p class="aside">Wine is optional. You only need it if you want to use Windows VST3 plugins through yabridge.</p>
         <p>DawLunix runs fully without Wine: dSynth, drums, the mixer, export, and native Linux VST3s such as Surge XT.</p>
         <h3>Supported systems</h3>
         <p>Ubuntu 24.04 (amd64). This build requires glibc 2.38 or newer.</p>
         <h3>Checksum</h3>
-        <p class="checksum">sha256 <code>7bc38bb180fa2adc52b6d2b8e81783eb24ca6a9b4dd708a13154d6902601c0cf</code></p>
-        <p>The file is 92,538,794 bytes. The hosted name is <code>dawlunix_1.0.0.beta25_amd64.deb</code>. The package version is <code>1.0.0~beta25</code>. It is the only asset on the <a href="https://github.com/a6gitti/dawlunix-site/releases/tag/v1.0.0-beta25">v1.0.0-beta25</a> pre-release.</p>
+        <p class="checksum">sha256 <code>0484bacf670e8bc5440f5167cd1c7155ba93f4218600b77323a3802a5c000577</code></p>
+        <p>The file is 92,586,564 bytes. The hosted name is <code>dawlunix_1.0.0.beta26_amd64.deb</code>. The package version is <code>1.0.0~beta26</code>. It is the only asset on the <a href="https://github.com/a6gitti/dawlunix-site/releases/tag/v1.0.0-beta26">v1.0.0-beta26</a> pre-release.</p>
         <h3>Install</h3>
-        <pre class="command"><code>sudo apt install ./dawlunix_1.0.0.beta25_amd64.deb</code></pre>
+        <pre class="command"><code>sudo apt install ./dawlunix_1.0.0.beta26_amd64.deb</code></pre>
         <p>apt may pull in Wine as a Recommends. To skip it:</p>
-        <pre class="command"><code>sudo apt install --no-install-recommends ./dawlunix_1.0.0.beta25_amd64.deb</code></pre>
+        <pre class="command"><code>sudo apt install --no-install-recommends ./dawlunix_1.0.0.beta26_amd64.deb</code></pre>
       </div>
     </section>
   </main>
