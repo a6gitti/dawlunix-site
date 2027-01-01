@@ -105,6 +105,8 @@ footer { padding: 28px 0 42px; color: #9db0a6 }
   .action { width: 100% }
   #features, footer { gap: 8px; font-size: .94rem }
   #screenshots { margin: 0 0 28px }
+  #mixer a { display: block; overflow-x: auto; scrollbar-color: var(--line) transparent }
+  #mixer img { width: 990px; max-width: none }
   #freeze img { width: 100%; height: max(215px,50vw); object-fit: cover; object-position: 14% center }
 }
 @media (max-width: 385px) {
